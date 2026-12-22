@@ -6,7 +6,8 @@
 
 | # | Module | Status | Key Concepts | Folder |
 |---|---|:---:|---|---|
-| 01 | **Variables and Strings** | 🚧 In progress | `let`/`const`, Template Literals, String Methods | [Access](./01-variables-and-strings/README.md) |
+| 01 | **Variables and Strings** | ✅ Done | `let`/`const`, Template Literals, String Methods | [Access](./01-variables-and-strings/README.md) |
+| 02 | **Booleans and Numbers** | 🚧 In progress | - | [Access](./02-booleans-and-numbers/README.md) |
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
@@ -19,6 +20,7 @@
 ```text
 fcc-javascript
 ├── 01-variables-and-strings/
+├── 02-booleans-and-numbers/
 ├── .gitignore
 └── README.md
 ```
