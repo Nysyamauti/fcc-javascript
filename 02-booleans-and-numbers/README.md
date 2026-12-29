@@ -6,5 +6,9 @@
 
 | # | Project | Type | Path |
 |---|---|---|:---:|
+| 01 | **Debug Type Coercion Errors in a Buggy App** | *Lab* | [01-debug-type-coercion](./01-debug-type-coercion/script.js) |
 
 ## 🧠 Key Concepts
+
+- **Implicit Type Coercion:** JavaScript automatically converts types in mixed expressions (`+` favors string concatenation when a string is present, while `-`, `*`, and `/` convert operands to numbers).
+
