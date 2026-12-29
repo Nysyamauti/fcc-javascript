@@ -7,7 +7,7 @@
 | # | Module | Status | Key Concepts | Folder |
 |---|---|:---:|---|---|
 | 01 | **Variables and Strings** | ✅ Done | `let`/`const`, Template Literals, String Methods | [Access](./01-variables-and-strings/README.md) |
-| 02 | **Booleans and Numbers** | 🚧 In progress | - | [Access](./02-booleans-and-numbers/README.md) |
+| 02 | **Booleans and Numbers** | ✅ Done | Type coercion, increment/decrement, strict equality (`===`), conditionals, `Math` & `Number` methods | [Access](./02-booleans-and-numbers/README.md) |
 
 **Status legend:** ⏳ Not started · 🚧 In progress · ✅ Done
 
